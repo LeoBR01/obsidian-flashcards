@@ -1,0 +1,10 @@
+# Obsidian workspace state (local por máquina)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/*.log
+
+# NÃO ignorar:
+# .obsidian/plugins/         → plugin precisa sincronizar
+# .obsidian/community-plugins.json → habilita o plugin
+# .obsidian/plugins/english-flashcards/data.json → progresso SM-2 sincroniza
